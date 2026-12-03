@@ -224,7 +224,7 @@ export function parseOfficeMarkdown(md) {
 
   let html = out.join('\n');
   fences.forEach((block, idx) => {
-    html = html.replace(`%%CB${idx}%%`, block);
+    html = html.replace(`%%CB${idx}%%`, () => block);
   });
   return html;
 }

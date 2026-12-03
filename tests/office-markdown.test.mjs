@@ -28,6 +28,12 @@ test('office markdown emits structured headings, lists, and fenced code chrome',
   assert.doesNotMatch(html, /browserbot-code-details/);
 });
 
+test('office markdown preserves shell PID syntax in fenced code', () => {
+  const html = parseOfficeMarkdown('```sh\necho "$$"\n```');
+
+  assert.match(html, /<code class="language-sh">echo &quot;\$\$&quot;<\/code>/);
+});
+
 test('mountMarkdownCodeCopy adds a one-click copy bar without rewriting the code', async () => {
   const copied = [];
   class El {
