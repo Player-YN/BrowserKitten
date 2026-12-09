@@ -376,7 +376,7 @@ export const RECOMMENDED_CHAT_MODELS = [
   { id: 'gpt-4o-mini', name: 'GPT-4o mini' },
   { id: 'openai/gpt-4o', name: 'OpenRouter · GPT-4o' },
   { id: 'anthropic/claude-sonnet-4', name: 'OpenRouter · Claude Sonnet' },
-  { id: 'MiniMax-Text-01', name: 'MiniMax Text-01' },
+  { id: 'MiniMax-M4', name: 'MiniMax M4' },
   { id: 'gemini-2.5-flash', name: 'Gemini 2.5 Flash' }
 ];
 
