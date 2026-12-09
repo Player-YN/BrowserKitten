@@ -130,7 +130,7 @@ export const PROVIDER_PRESETS = [
     id: 'minimax',
     name: 'MiniMax',
     baseURL: 'https://api.minimaxi.com/v1',
-    model: 'MiniMax-Text-01',
+    model: 'MiniMax-M4',
     protocol: 'openai-compatible',
     apiKeyPlaceholder: 'eyJ... / API key',
     image: {
